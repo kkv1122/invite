@@ -1,0 +1,142 @@
+{
+  "sections": {
+    "story": true,
+    "showcase3d": true,
+    "countdown": true,
+    "timeline": true,
+    "venues": true,
+    "gallery": true,
+    "rsvp": true
+  },
+  "couple": {
+    "bride": "Priya Sharma",
+    "groom": "Arjun Mehta",
+    "brideFirst": "Priya",
+    "groomFirst": "Arjun",
+    "story": "Two souls who found each other across a thousand coincidences, and chose to make it forever.",
+    "quote": "In all the world, there is no heart for me like yours. In all the world, there is no love for you like mine.",
+    "quoteAuthor": "Maya Angelou"
+  },
+  "wedding": {
+    "date": "2025-02-14T17:00:00",
+    "displayDate": "February 14, 2025",
+    "time": "5:00 PM onwards",
+    "hashtag": "#PriyaArjunForever"
+  },
+  "story": [
+    {
+      "chapter": "01",
+      "title": "First Glance",
+      "subtitle": "Where it all began",
+      "text": "It was the monsoon of 2019. A crowded bookstore in Mumbai, and two people reaching for the same book. Their eyes met, and the world softened.",
+      "image": "https://images.unsplash.com/photo-1519741497674-611481863552?w=1400&q=80",
+      "layout": "right"
+    },
+    {
+      "chapter": "02",
+      "title": "The Journey",
+      "subtitle": "Together through everything",
+      "text": "From late night conversations about everything and nothing, to slow morning coffees — they built a world within a world. Every moment, a quiet ceremony.",
+      "image": "https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?w=1400&q=80",
+      "layout": "left"
+    },
+    {
+      "chapter": "03",
+      "title": "The Proposal",
+      "subtitle": "A moment for eternity",
+      "text": "Under a sky lit with stars, beside the Arabian Sea, he held her hands and asked the question she had answered in her heart long ago. She said yes.",
+      "image": "https://images.unsplash.com/photo-1606800052052-a08af7148866?w=1400&q=80",
+      "layout": "right"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "mehendi",
+      "title": "Mehendi & Sangeet",
+      "date": "February 12, 2025",
+      "time": "4:00 PM",
+      "description": "An evening of colour, music, and the warm glow of celebration. Join us as henna adorns the bride and melodies fill the air.",
+      "venue": "The Grand Orchid Ballroom",
+      "dress": "Colourful & Festive",
+      "icon": "✦"
+    },
+    {
+      "id": "haldi",
+      "title": "Haldi Ceremony",
+      "date": "February 13, 2025",
+      "time": "10:00 AM",
+      "description": "A sacred ritual of turmeric and blessings. An intimate gathering of family, laughter, and tradition passed through generations.",
+      "venue": "The Mehta Family Residence",
+      "dress": "Yellow & White",
+      "icon": "✧"
+    },
+    {
+      "id": "baraat",
+      "title": "Baraat & Jaimala",
+      "date": "February 14, 2025",
+      "time": "3:00 PM",
+      "description": "The groom arrives in splendour, music and dance leading the way. The garlands exchange, and two families become one.",
+      "venue": "The Palace Grounds",
+      "dress": "Traditional Formal",
+      "icon": "♛"
+    },
+    {
+      "id": "wedding",
+      "title": "The Wedding Ceremony",
+      "date": "February 14, 2025",
+      "time": "5:00 PM",
+      "description": "Sacred vows beneath the stars. Seven sacred steps around the holy fire — a promise that transcends every lifetime.",
+      "venue": "The Palace Grounds — Main Mandap",
+      "dress": "Formal / Black Tie",
+      "icon": "◈"
+    },
+    {
+      "id": "reception",
+      "title": "Grand Reception",
+      "date": "February 14, 2025",
+      "time": "8:00 PM",
+      "description": "Celebrate love, life, and the beautiful journey ahead. An evening of fine dining, dancing, and memories made to last forever.",
+      "venue": "The Palace Grounds — Royal Hall",
+      "dress": "Black Tie",
+      "icon": "✦"
+    }
+  ],
+  "venues": [
+    {
+      "id": "ceremony",
+      "name": "The Palace Grounds",
+      "subtitle": "Ceremony & Reception",
+      "address": "Ballard Estate, Near Gateway of India, Mumbai, Maharashtra 400001",
+      "image": "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1400&q=80",
+      "mapUrl": "https://maps.google.com/?q=Gateway+of+India+Mumbai",
+      "calendarDate": "20250214T170000",
+      "calendarEnd": "20250214T230000"
+    },
+    {
+      "id": "mehendi",
+      "name": "The Grand Orchid",
+      "subtitle": "Mehendi & Sangeet",
+      "address": "Juhu Beach Road, Juhu, Mumbai, Maharashtra 400049",
+      "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=1400&q=80",
+      "mapUrl": "https://maps.google.com/?q=Juhu+Beach+Mumbai",
+      "calendarDate": "20250212T160000",
+      "calendarEnd": "20250212T220000"
+    }
+  ],
+  "gallery": [
+    { "id": 1, "src": "https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800&q=80", "span": "tall" },
+    { "id": 2, "src": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800&q=80", "span": "wide" },
+    { "id": 3, "src": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=800&q=80", "span": "normal" },
+    { "id": 4, "src": "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=800&q=80", "span": "tall" },
+    { "id": 5, "src": "https://images.unsplash.com/photo-1545232979-8bf68ee9b1af?w=800&q=80", "span": "normal" },
+    { "id": 6, "src": "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=800&q=80", "span": "wide" },
+    { "id": 7, "src": "https://images.unsplash.com/photo-1460978812857-470ed1c77af0?w=800&q=80", "span": "normal" },
+    { "id": 8, "src": "https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=800&q=80", "span": "tall" }
+  ],
+  "couplePhoto": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800&q=80",
+  "rsvp": {
+    "deadline": "January 25, 2025",
+    "contact": "priya.arjun.wedding@gmail.com",
+    "phone": "+91 98765 43210"
+  }
+}
