@@ -1,1 +1,0 @@
-open("README.md", "wb").write(b"---\ntitle: Invite\nemoji: \xf0\x9f\x8f\x86\ncolorFrom: blue\ncolorTo: blue\nsdk: docker\npinned: false\n---\n\nCheck out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference\n")
