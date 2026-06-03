@@ -1,6 +1,6 @@
 ---
-title: KV EvenTech Invite
-emoji: 🚀
+title: KV Event Invite
+emoji: 🏃
 colorFrom: yellow
 colorTo: red
 sdk: static
