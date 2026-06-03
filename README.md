@@ -1,8 +1,8 @@
 ---
 title: Invite
-emoji: 😻
-colorFrom: pink
-colorTo: purple
+emoji: 🏆
+colorFrom: blue
+colorTo: blue
 sdk: static
 pinned: false
 ---
