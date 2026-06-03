@@ -1,0 +1,22 @@
+{
+  "brideName": "Dimple",
+  "familyName": "The Bhupathi Family",
+  "events": {
+    "haldi": {
+      "title": "Haldi Ceremony",
+      "date": "06 June 2026",
+      "time": "06:00 PM",
+      "venue": "At House",
+      "address": "Kottapalem, Gopalapatnam"
+    },
+    "halfSaree": {
+      "title": "Half Saree Ceremony",
+      "date": "07 June 2026",
+      "time": "11:00 PM",
+      "dateISO": "2026-06-07T23:00:00+05:30",
+      "venue": "Danush Convention",
+      "address": "Narava Road, Kottapalem, Gopalapatnam",
+      "mapLink": "https://maps.app.goo.gl/VPiW413PNV4cLZiV9"
+    }
+  }
+}
