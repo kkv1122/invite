@@ -3,7 +3,7 @@ title: Invite
 emoji: 🏆
 colorFrom: blue
 colorTo: blue
-sdk: static
+sdk: docker
 pinned: false
 ---
 
