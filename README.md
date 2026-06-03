@@ -3,7 +3,7 @@ title: KV Event Invite
 emoji: 🏃
 colorFrom: yellow
 colorTo: red
-sdk: static
+sdk: docker
 pinned: false
 ---
 
