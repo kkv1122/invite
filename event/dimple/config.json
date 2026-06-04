@@ -31,7 +31,7 @@
   },
 
   "venue": {
-    "sectionHeading": "Venue",
+    "sectionHeading": "Venue & Reception",
     "locationLabel": "Main Event Location",
     "directionsLabel": "Get Directions"
   },
@@ -58,7 +58,7 @@
       "date": "07 June 2026",
       "time": "11:00 AM",
       "dateISO": "2026-06-07T11:00:00+05:30",
-      "venue": "Dhanush Convention",
+      "venue": "Danush Convention",
       "address": "Narava Road, Kottapalem, Gopalapatnam",
       "mapLink": "https://maps.app.goo.gl/VPiW413PNV4cLZiV9"
     }
