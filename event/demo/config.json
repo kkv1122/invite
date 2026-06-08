@@ -49,7 +49,7 @@
       "date": "14 Nov 2026",
       "time": "06:00 PM",
       "venue": "The Grand Hotel",
-      "address": "123 Event Street, City Center"
+      "address": "City Center, Mumbai"
     },
     "halfSaree": {
       "title": "Main Ceremony",
@@ -58,9 +58,9 @@
       "date": "15 Nov 2026",
       "time": "11:00 AM",
       "dateISO": "2026-11-15T11:00:00+05:30",
-      "venue": "Luxury Convention Hall",
-      "address": "456 Celebration Ave, Downtown",
-      "mapLink": "https://maps.google.com"
+      "venue": "Haveli Palace",
+      "address": "CSMT Road, Mumbai",
+      "mapLink": "https://maps.app.goo.gl/4MwN3U6FZoSbHfKK9"
     }
   }
 }
