@@ -70,7 +70,7 @@ app.post('/api/publish', upload.fields([
 
         // Commit to Hugging Face
         const commitInfo = await commit({
-            repo: "KVEvenTech/invite",
+            repo: { type: "space", name: "KVEvenTech/invite" },
             credentials: { accessToken: process.env.HF_TOKEN },
             title: `Auto-Deploy: Generated new invitation for ${clientName}`,
             operations: operations
