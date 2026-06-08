@@ -45,7 +45,7 @@ app.post('/api/publish', upload.fields([
         // 1. Add config.json
         if (configJson) {
             operations.push({
-                operation: "add",
+                operation: "addOrUpdate",
                 path: `event/${clientName}/config.json`,
                 content: new Blob([configJson], { type: 'application/json' })
             });
@@ -54,7 +54,7 @@ app.post('/api/publish', upload.fields([
         // 2. Add uploaded files
         if (req.files && req.files.caricature) {
             operations.push({
-                operation: "add",
+                operation: "addOrUpdate",
                 path: `event/${clientName}/caricature.png`,
                 content: new Blob([req.files.caricature[0].buffer])
             });
@@ -62,7 +62,7 @@ app.post('/api/publish', upload.fields([
 
         if (req.files && req.files.backgroundMusic) {
             operations.push({
-                operation: "add",
+                operation: "addOrUpdate",
                 path: `event/${clientName}/background.mp3`,
                 content: new Blob([req.files.backgroundMusic[0].buffer])
             });
@@ -95,10 +95,10 @@ const fs = require('fs');
 const path = require('path');
 
 // Dynamic routing for the unified React Frontend Engine
-app.get('/event/:clientName', (req, res) => {
-    // Exclude API or static file requests (e.g. .css, .js, .png)
+app.get(['/event/:clientName', '/event/:clientName/*'], (req, res, next) => {
+    // Exclude API or static file requests (e.g. .css, .js, .png, .json)
     if (req.path.includes('.')) {
-        return res.status(404).send('Not found');
+        return next();
     }
 
     const clientName = req.params.clientName;
