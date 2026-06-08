@@ -1,5 +1,7 @@
-FROM nginx:alpine
-COPY default.conf /etc/nginx/conf.d/default.conf
-COPY . /usr/share/nginx/html
+FROM node:18-alpine
+WORKDIR /app
+COPY package*.json ./
+RUN npm install
+COPY . .
 EXPOSE 7860
-CMD ["nginx", "-g", "daemon off;"]
+CMD ["npm", "start"]
