@@ -95,7 +95,7 @@ const fs = require('fs');
 const path = require('path');
 
 // Dynamic routing for the unified React Frontend Engine
-app.get(['/event/:clientName', '/event/:clientName/*'], (req, res, next) => {
+app.get('/event/:clientName', (req, res, next) => {
     // Exclude API or static file requests (e.g. .css, .js, .png, .json)
     if (req.path.includes('.')) {
         return next();
