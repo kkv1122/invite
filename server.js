@@ -84,8 +84,52 @@ app.post('/api/publish', upload.fields([
     }
 });
 
-// Serve static files for the actual invitations and the maker portal
+app.get('/', (req, res) => {
+    res.redirect('/admin/index.html');
+});
+
+// Serve static files (this serves assets, admin portal, etc.)
 app.use(express.static(__dirname));
+
+const fs = require('fs');
+const path = require('path');
+
+// Dynamic routing for the unified React Frontend Engine
+app.get('/event/:clientName*', (req, res) => {
+    // Exclude API or static file requests (e.g. .css, .js, .png)
+    if (req.path.includes('.')) {
+        return res.status(404).send('Not found');
+    }
+
+    const clientName = req.params.clientName;
+    const indexPath = path.join(__dirname, 'index.html');
+    const configPath = path.join(__dirname, 'event', clientName, 'config.json');
+
+    fs.readFile(indexPath, 'utf8', (err, htmlData) => {
+        if (err) return res.status(500).send('Error reading index.html');
+
+        // Try to read client config to inject Open Graph tags
+        fs.readFile(configPath, 'utf8', (err, configDataStr) => {
+            if (!err) {
+                try {
+                    const config = JSON.parse(configDataStr);
+                    const title = `${config.brideName}'s Invitation`;
+                    const description = config.intro?.sequenceInvite || 'You are invited to celebrate with us.';
+                    const ogImage = `https://kveventech-invite.hf.space/event/${clientName}/caricature.png`;
+                    
+                    // Replace generic tags with specific tags
+                    htmlData = htmlData.replace(/<title>.*<\/title>/, `<title>${title}</title>`);
+                    htmlData = htmlData.replace(/content="Jane Doe's Main Ceremony"/g, `content="${title}"`);
+                    htmlData = htmlData.replace(/content="https:\/\/kveventech-invite\.hf\.space\/event\/demo\/og-image-invite\.jpg"/g, `content="${ogImage}"`);
+                    htmlData = htmlData.replace(/content="https:\/\/kveventech-invite\.hf\.space\/event\/demo\/"/g, `content="https://kveventech-invite.hf.space/event/${clientName}/"`);
+                } catch (e) {
+                    console.error("Error parsing config for OG tags", e);
+                }
+            }
+            res.send(htmlData);
+        });
+    });
+});
 
 app.listen(port, () => {
     console.log(`Server listening on port ${port}`);
