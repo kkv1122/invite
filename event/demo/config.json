@@ -1,0 +1,66 @@
+{
+  "brideName": "Jane Doe",
+  "familyName": "The Doe Family",
+
+  "intro": {
+    "tagline": "Invites You",
+    "buttonText": "Open Invitation",
+    "sequenceInvite": "We cordially invite you",
+    "sequenceTo": "To celebrate"
+  },
+
+  "hero": {
+    "badge": "You Are Invited"
+  },
+
+  "scratchReveal": {
+    "teaser": "✦ For You ✦",
+    "heading": "A Little Secret",
+    "revealLabel": "Save The Date"
+  },
+
+  "countdown": {
+    "label": "Celebration Begins In",
+    "heading": "Counting Down",
+    "doneMessage": "The Celebration Is Here!"
+  },
+
+  "celebrations": {
+    "sectionTag": "✦ The Celebrations ✦",
+    "sectionHeading": "Joyous Events"
+  },
+
+  "venue": {
+    "sectionHeading": "Venue & Reception",
+    "locationLabel": "Main Event Location",
+    "directionsLabel": "Get Directions"
+  },
+
+  "blessings": {
+    "heading": "With Best Compliments",
+    "suffix": "& Family & Friends"
+  },
+
+  "events": {
+    "haldi": {
+      "title": "Welcome Dinner",
+      "badge": "PRE-EVENT",
+      "blessing": "Join us for an evening of joy and laughter",
+      "date": "14 Nov 2026",
+      "time": "06:00 PM",
+      "venue": "The Grand Hotel",
+      "address": "123 Event Street, City Center"
+    },
+    "halfSaree": {
+      "title": "Main Ceremony",
+      "badge": "MAIN EVENT",
+      "blessing": "Witness a beautiful milestone in {brideName}'s life",
+      "date": "15 Nov 2026",
+      "time": "11:00 AM",
+      "dateISO": "2026-11-15T11:00:00+05:30",
+      "venue": "Luxury Convention Hall",
+      "address": "456 Celebration Ave, Downtown",
+      "mapLink": "https://maps.google.com"
+    }
+  }
+}
