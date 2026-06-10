@@ -18,6 +18,29 @@
     "heading": "The Auspicious Hour",
     "doneMessage": "The celebrations have begun!"
   },
+  "couple": {
+    "sectionTag": "Two Families, One Destiny",
+    "sectionHeading": "The Blessed Union",
+    "andText": "&",
+    "bride": {
+      "name": "Zara",
+      "fullName": "Zara Khan",
+      "title": "The Bride",
+      "parents": "Daughter of",
+      "fatherName": "Mr. Irfan Khan",
+      "motherName": "Mrs. Shaheen Khan",
+      "photo": "bride.png"
+    },
+    "groom": {
+      "name": "Aryan",
+      "fullName": "Aryan Sharma",
+      "title": "The Groom",
+      "parents": "Son of",
+      "fatherName": "Mr. Rajesh Sharma",
+      "motherName": "Mrs. Priya Sharma",
+      "photo": "groom.png"
+    }
+  },
   "celebrations": {
     "sectionTag": "The Royal Programme",
     "sectionHeading": "Sacred Ceremonies"
